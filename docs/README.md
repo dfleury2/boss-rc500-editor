@@ -16,14 +16,23 @@ MacOs Catalina [here](http://simplecpp.free.fr/boss-rc500/downloads/).
 
 I am currently using this tool under Linux Debian (bullseye).
 
-For MacOs users with M1 processor, you will need something called Rosetta to run the 
+For MacOs users with M1 processor, you will need something called Rosetta to run the
 Catalina binary, else you will need to compile the program by yourself.
+
+## Support
+
+The editor is free, open source and has no ads, But I need some resources to maintain it (as of today, I have nor more
+access to a MacOS development environment).
+
+So, if you find it useful, you can [support me on Ko-fi](https://ko-fi.com/simplecpp) ❤️
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/simplecpp)
 
 ## Basic Usage
 
-When the tool starts, it loads a default configuration file, 
+When the tool starts, it loads a default configuration file,
 MEMORY_DEFAULT.RC0, in the resource directory.
-So you can start creating a configuration file without your RC-500 
+So you can start creating a configuration file without your RC-500
 connected to your PC.
 
 If your looper is connected, you can directly open the MEMORY1.RC0 file
@@ -54,7 +63,7 @@ For a new database, you will be prompted for a directory name on your
 disk (or directly in your looper).
 
 All files needed by the Boss RC500 looper will we writtent to disk
-MEMORO1.RC0, MEMORY2.RC0, SYSTEM1.RC0 and  SYSTEM2.RC0.
+MEMORO1.RC0, MEMORY2.RC0, SYSTEM1.RC0 and SYSTEM2.RC0.
 
 It allows the looper to take in account the new files else it tries
 to load one that contains the checksum (no computed by the tool)
@@ -75,7 +84,7 @@ Edit allows to change the current memory name.
 
 ![Copy](./images/copy.png)
 
-This option allow you to copy the current memory slot to range of memory  slots.
+This option allow you to copy the current memory slot to range of memory slots.
 So you can easily duplicate your setting from a slot to some other quickly.
 
 At the right of the Copy button, Advanced copy ('>') allow to copy the
@@ -103,7 +112,7 @@ Cancel will revert any changes you have made.
 
 This window allows you to edit the SYSTEM part of the looper.
 
-#### Apply 
+#### Apply
 
 Apply will apply the changes to global system database.
 

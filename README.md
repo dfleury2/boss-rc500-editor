@@ -12,6 +12,15 @@ Boss rc-500 tool to play with the XML configuration... until Boss make our life 
 If you just want to use it without dive into the glory details, you can go the
 documentation directly [here](https://dfleury2.github.io/boss-rc500-editor/#/).
 
+## Support
+
+The editor is free, open source and has no ads, But I need some resources to maintain it (as of today, I have nor more
+access to a MacOS development environment).
+
+So, if you find it useful, you can [support me on Ko-fi](https://ko-fi.com/simplecpp) ❤️
+
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/simplecpp)
+
 ## Compilation
 
 You need to install : CMake (https://cmake.org/) + Conan v2 (https://conan.io/)
