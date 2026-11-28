@@ -25,6 +25,8 @@ class BossRcEditorRecipe(ConanFile):
     )
 
     def requirements(self):
+        # Keep transitive Brotli requirements (notably Qt/Freetype) on Qt's version.
+        self.requires("brotli/1.1.0", override=True)
         if self.settings.os == "Linux":
             self.requires("libusb/1.0.29")
 
